@@ -1,4 +1,3 @@
-// Suggested location: lib/tickets.ts
 import QRCode from 'qrcode'
 import { Resend } from 'resend'
 
